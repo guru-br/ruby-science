@@ -1,10 +1,10 @@
 # Introduction
 
-Ruby on Rails has been evolving for over two decades and its community has
-developed a number of principles for building applications that are fast, fun
-and easy to change: Don't repeat yourself, keep logic out of your views, don't
-overload your controllers, and keep business logic in your models. These
-principles carry most applications to their first release or beyond.
+Ruby on Rails is more than 15 years old and its community has developed a number
+of principles for building applications that are fast, fun and easy to change:
+Don't repeat yourself, keep logic out of your views, don't overload your
+controllers, and keep business logic in your models. These principles carry most
+applications to their first release or beyond.
 
 However, these principles only get you so far. After a few releases, most
 applications begin to suffer. Models become overloaded, classes become few and
@@ -19,7 +19,4 @@ use the lessons learned by these developers to write good Rails applications by
 applying good object-oriented programming.
 
 Ruby Science outlines a process for detecting emerging problems in code and
-dives into the solutions, old and new. In this edition, we've updated the
-example application to Rails 8.1 and added new content on Service Objects, Query
-Objects, Policy Objects, Data Clumps, and Premature Optimization -- reflecting
-the patterns that modern Rails developers reach for every day.
+dives into the solutions, old and new.

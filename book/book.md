@@ -45,10 +45,6 @@
 
 <<[code_smells/callback.md]
 
-<<[code_smells/data_clump.md]
-
-<<[code_smells/premature_optimization.md]
-
 <<[solutions/solutions_intro.md]
 
 <<[solutions/replace_conditional_with_polymorphism.md]
@@ -90,12 +86,6 @@
 <<[solutions/replace_callback_with_method.md]
 
 <<[solutions/use_convention_over_configuration.md]
-
-<<[solutions/extract_service_object.md]
-
-<<[solutions/use_query_object.md]
-
-<<[solutions/introduce_policy_object.md]
 
 <<[principles/principles_intro.md]
 
